@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Portfolio</title>
+  <link rel="stylesheet" href="Ficher.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Accueil -->
+  <header id="accueil">
+    <div class="presentation">
+     <h1>Je suis <span class="turquoise">LEO</span>, Développeur en devenir passionné par le web et le design !</h1>
+    <img src="profil.jpg" alt="Photo de profil" width="300" height="300">
+    </div>
+    <div class="center">
+    <a href="projet3.html"target="_blank" class="btn">Voir mes projets</a>
+    </div>
+  </header>
+    <!-- À propos -->
+  <section id="apropos">
+    <h2><span class="turquoise">À propos</span></h2>
+    <div class="apropos-container"> 
+      <!--ajout de la photo-->
+      <div class="apropos-text">
+             <p>
+Je m’appelle<span class="turquoise"> ALI </span>,passionné par 
+la création de sites web modernes et
+interactifs.<br><br>je suis actuellement etudiant en <span class="turquoise">developpement web</span>,
+et je cherche a ameliorer mes competences en JavaScript, HTML et CSS.<br><br>
+J’adore transformer mes idées en
+ projets concrets et expérimenter avec de
+ nouvelles technologies.
+   </p>
+     <a href="Cv.jpg"target="_blank" class="btn">Télécharger mon CV
+     </a> 
+    </div>
+
+      <div class="apropos-image">
+      <img src="photo1.jpg"alt="photo de profil" width="200" height="200">
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section id="projets">
+    <h2> <span class="turquoise">Mes Projets</span></h2>
+    <div class="projets-container">
+      <div class="projet">
+        <p>Mini-jeu en JavaScript utilisant des événements DOM.</p>
+        <a href="projet5.html" class="btn">Voir</a>
+      </div>
+      <div class="projet">
+        <p>Application web avec HTML, CSS et JS.</p>
+        <a href="projet4.html" class="btn">Voir</a>
+      </div>
+      <div class="projet">
+        <p>Portfolio interactif avec animations.</p>
+        <a href="projet3.html" class="btn">Voir</a>
+      </div>
+    </div>
+  </section> 
+
+  <!-- Compétences -->
+  <section id="competences">
+    <h2>Mes Compétences</h2>
+    <div class="skills">
+      <div>
+        <h3>Soft Skills</h3>
+        <p>Gestion de projet</p>
+        <div class="bar"><span style="width: 80%"></span></div>
+        <p>Résolution de problème</p>
+        <div class="bar"><span style="width: 70%"></span></div>
+        <p>Adaptabilité</p>
+        <div class="bar"><span style="width: 60%"></span></div>
+      </div>
+      <div>
+        <h3>Hard Skills</h3>
+        <p>HTML</p>
+        <div class="bar"><span style="width: 90%"></span></div>
+        <p>CSS</p>
+        <div class="bar"><span style="width: 80%"></span></div>
+        <p>JavaScript</p>
+        <div class="bar"><span style="width: 65%"></span></div>
+        <p>VS Code</p>
+        <div class="bar"><span style="width: 75%"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Vous avez un projet en tête ?</h2>
+    <p>N’hésitez pas à me <span>contacter</span></p>
+    <form id="contactForm">
+      <input type="text" id="prenom" placeholder="PRENOM" required>
+      <input type="text" id="nom" placeholder="NOM" required>
+      <input type="text" id="sujet" placeholder="Votre sujet" required>
+      <textarea id="message" placeholder="Votre message" required></textarea>
+      <button type="submit" class="btn">Envoyer</button>
+    </form>
+  </section>
+
+  <script src="Ficher.js"></script>
+</body>
+</html>

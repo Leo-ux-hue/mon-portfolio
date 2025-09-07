@@ -1,0 +1,207 @@
+/* Style global */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #f4f4f9;
+}
+/*accueil*/
+.btn{
+  background: #00c4b4; /* bleu vif */
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+.center{
+  text-align:center;
+  margin-top:20px;
+}
+
+/*A propos*/
+.presentation h1{
+ font-size: 10px;
+  max-width: 100px;
+  line-height:1.2;
+  text-align: center;
+  margin-bottom:20px;
+  }
+#apropos {background-color: #f9f9f9;  /* gris clair comme la maquette */
+  padding: 40px;
+    text-align: center;
+  }
+  #apropos img {
+  width: 200px;          /* ajuste la taille */
+  height: 200px;
+  border-radius: 50%;    /* rend l’image ronde */
+  object-fit: cover;     /* garde un bon cadrage */
+  border: 3px solid #00c4b4; /* petit contour autour (facultatif) */
+} 
+
+/* section Mes projets */
+#projets {
+  background-color:#f9f9f9; /* bleu clair */
+  padding: 40px;
+  text-align: center;
+}
+.titre-projets {
+color: #00c4b4;
+ font-weight:bold;
+}
+.turquoise {
+  color: #00c4b4;
+}
+/* Navigation */
+nav {
+  background: #222;
+  padding: 10px;
+  text-align: center;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+/*section presentation*/
+.presentation{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin:40px 0;
+}
+.presentation h1{
+  font-size: 24px;
+  max-width: 600px;
+  line-height:1.4;
+}
+  .profil{
+    width:120px;
+    height:auto;
+    border-radius:50%;
+}
+
+/* Boutons */
+.btn {
+  background: #00c4b4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+/* Mise en page de la section À propos */
+.apropos-container {
+  display: flex;              /* Met texte et image côte à côte */
+  align-items: center;
+  justify-content:space-between;
+  gap: 40px;                  /* espace entre texte et image */
+  background-color: #f9f9f9;  /* gris clair comme la maquette */
+  padding: 40px;
+  border-radius: 12px;
+}
+/* Texte à gauche */
+.apropos-texte {
+flex:1 ;  /* prend la moitié de l’espace */
+text-align: left;
+display: flex; 
+flex-direction: column;
+line-height:1.8;/* espace entre les lignes */
+align-items: flex-start; /* aligne le texte à gauche */
+gap:20px; /* espace entre les paragraphes */
+font-size:14px;
+}
+/* Bouton */
+.cv-button {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 20px;
+  background-color: #00c9a7;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Image à droite */
+.apropos-image img {
+  width: 180px;
+  border-radius: 50%; /* rend la photo ronde */
+  border: 4px solid#00c9a7;
+}
+
+.btn:hover {
+  background: #009688;
+}
+
+/* Sections */
+header, section {
+  padding: 50px 20px;
+}
+
+/* Projets */
+.projets-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.projet {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 250px;
+}
+
+/* Compétences */
+.skills {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+#competences {
+  background: #f9f9f9;
+  padding: 40px 20px;
+    text-align: center;
+}
+.bar {
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+.bar span {
+  display: block;
+  height: 10px;
+  background: #00c4b4;
+}
+
+/* Contact */
+#contact {
+  background: #222;
+  color: white;
+}
+#contact span {
+  color: #00c4b4;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+form input, form textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}

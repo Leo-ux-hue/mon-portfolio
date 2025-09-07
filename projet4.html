@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculateur de prêt hypothécaire</title>
+</head>
+<body>
+  <h1>Calculateur de prêt hypothécaire</h1>
+
+  <label>Montant du prêt (€) : <input type="number" id="montant"></label><br>
+  <label>Taux d’intérêt annuel (%) : <input type="number" id="taux"></label><br>
+  <label>Durée (années) : <input type="number" id="duree"></label><br><br>
+
+  <button onclick="calculerPaiement()">Calculer</button>
+
+  <p id="resultet"></p>
+
+
+  <script>
+    function 
+    calculerPaiement() {
+      const montant = parseFloat(document.getElementById('montant').value);
+      const taux = parseFloat(document.getElementById('taux').value);
+      const duree = parseInt(document.getElementById('duree').value); }
+
+      if (isNaN(montant) || montant <= 0 || isNaN(taux) || taux <= 0 || isNaN(duree) || duree <= 0) {
+        alert("Veuillez saisir des valeurs valides !");
+        return;
+      }
+
+      const r = (taux / 100) / 12;
+      const n = duree * 12;
+
+      const M = montant * (r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+
+      document.getElementById('resultet').textContent =
+        `Paiement mensuel : ${M.toFixed(2)} €;
+    
+  </script>
+</body>
+</html>
+
+
